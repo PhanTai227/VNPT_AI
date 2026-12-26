@@ -35,9 +35,9 @@
 
 ## 2. Tóm Tắt Giải Pháp (~100 chữ)
 
-**VNPT Lá Chắn Số** là ứng dụng di động giúp bảo vệ các gia đình Việt Nam (đặc biệt là người cao tuổi) trước tội phạm lừa đảo cuộc gọi và tin nhắn trực tuyến, vận hành trên hệ sinh thái **VNPT Sovereign AI**. Giải pháp tập trung giải quyết sâu hai khâu thiết yếu:
-1. **Phòng ngừa sớm (`AI Scam Radar`):** Kết nối **`vnSocial`**, **`VNPT LLM`** và **`VNPT SmartVoice`** để tự động phát hiện phương thức lừa đảo mới trong 24 giờ, rút gọn thành thẻ cảnh báo 3 ý và phát thanh giọng nói 3 miền dễ tiếp nhận.
-2. **Ứng cứu tức thì (`Family SOS Circle`):** Khi cha mẹ gặp cuộc gọi thao túng tâm lý, chỉ 1 chạm nút SOS sẽ phát hướng dẫn xử lý an toàn tại chỗ và gửi cảnh báo thời gian thực kèm phân tích rủi ro sang máy con cái để can thiệp kịp thời.
+**VNPT Lá Chắn Số** là ứng dụng di động giúp bảo vệ các gia đình Việt Nam (đặc biệt là người cao tuổi) trước nạn lừa đảo cuộc gọi, tin nhắn trực tuyến và **tin giả sức khỏe trên mạng xã hội**, vận hành trên hệ sinh thái **VNPT Sovereign AI**. Giải pháp tập trung giải quyết sâu hai khâu thiết yếu:
+1. **Phòng ngừa sớm (`AI Scam & Health Radar`):** Kết nối **`vnSocial`**, **`VNPT LLM`** và **`VNPT SmartVoice`** để tự động phát hiện phương thức lừa đảo mới và **tin giả về thuốc/thực phẩm chức năng** trong 24 giờ, rút gọn thành thẻ cảnh báo 3 ý và phát thanh giọng nói 3 miền dễ tiếp nhận.
+2. **Ứng cứu tức thì (`Family SOS Circle`):** Khi cha mẹ gặp cuộc gọi thao túng tâm lý hoặc định mua thuốc theo quảng cáo sai sự thật, chỉ 1 chạm nút SOS sẽ phát hướng dẫn xử lý an toàn tại chỗ và gửi cảnh báo thời gian thực kèm phân tích rủi ro sang máy con cái để can thiệp kịp thời.
 
 ---
 
@@ -52,16 +52,16 @@
 ## 4. Kiến Trúc Giải Pháp & Hai Tình Huống Minh Họa Thực Tế
 
 ### A. Hai trụ cột chức năng chính
-- **Trụ cột 1 — `AI Scam Radar` (Bản tin & Phát thanh Cảnh báo Thủ đoạn mới):**
-  - `vnSocial` thu thập dữ liệu thảo luận công khai để phát hiện sớm các kịch bản lừa đảo vừa xuất hiện theo ngày.
-  - `VNPT LLM` chuẩn hóa mỗi thủ đoạn thành 3 dòng ngắn gọn: *(1) Phương thức tiếp cận → (2) Dấu hiệu giả mạo → (3) Nguyên tắc xử lý*.
+- **Trụ cột 1 — `AI Scam & Health Radar` (Bản tin & Phát thanh Cảnh báo Thủ đoạn mới + Tin giả Sức khỏe):**
+  - `vnSocial` thu thập dữ liệu thảo luận công khai để phát hiện sớm các kịch bản lừa đảo tài chính và **các bài đăng/video quảng cáo thuốc gia truyền giả mạo bác sĩ, thực phẩm chức năng thổi phồng công dụng** nhắm vào người lớn tuổi.
+  - `VNPT LLM` đối chiếu nguồn thông tin chính thống (Bộ Y tế, báo chí chính thống) để chuẩn hóa mỗi cảnh báo thành 3 dòng ngắn gọn: *(1) Nội dung lừa đảo/thổi phồng → (2) Dấu hiệu giả mạo → (3) Nguyên tắc xử lý*.
   - `VNPT SmartVoice` chuyển bản tin thành âm thanh 25 giây giọng Bắc – Trung – Nam. Con cái có thể gửi trực tiếp bản tin nhắc nhở lên màn hình máy cha mẹ chỉ với 1 chạm.
 - **Trụ cột 2 — `Family SOS Circle` (Vòng tròn Hỗ trợ Gia đình tức thì):**
   - Tích hợp 2 chế độ hiển thị: Giao diện chữ lớn tối giản cho cha mẹ và giao diện quản lý an toàn cho người bảo hộ.
-  - Khi cha mẹ bấm nút SOS, ứng dụng phát âm thanh hướng dẫn ngắt cuộc gọi, không cung cấp mã OTP, đồng thời đẩy thông báo khẩn kèm phân tích kịch bản của `VNPT LLM` sang điện thoại người thân.
+  - Khi cha mẹ bấm nút SOS (khi bị gọi đe dọa hoặc định chuyển tiền mua thuốc lạ), ứng dụng phát âm thanh hướng dẫn dừng giao dịch, đồng thời đẩy thông báo khẩn kèm phân tích của `VNPT LLM` sang điện thoại người thân.
 
 ### B. Ví dụ vận hành thực tế
-- **Ví dụ 1 — Phòng ngừa chủ động (07:00 Sáng):** Khi xuất hiện đợt phát tán tin nhắn SMS/Zalo giả mạo ngân hàng và cổng dịch vụ công yêu cầu bấm link cập nhật sinh trắc học, `vnSocial` ghi nhận tín hiệu tăng vọt → `VNPT LLM` tạo thẻ cảnh báo ngắn → `SmartVoice` phát bản tin sáng nhắc trước cho phụ huynh. Nhờ biết trước dấu hiệu (không bấm link ngoài ứng dụng chính thức), phụ huynh chủ động bỏ qua tin nhắn lừa đảo nhận được vào buổi trưa.
+- **Ví dụ 1 — Phòng ngừa chủ động & Chống tin giả sức khỏe (07:00 Sáng):** Khi xuất hiện đợt phát tán tin nhắn giả mạo ngân hàng yêu cầu cập nhật sinh trắc học hoặc **video AI cắt ghép hình ảnh bác sĩ quảng cáo "thuốc trị dứt điểm tiểu đường/xương khớp"**, `vnSocial` ghi nhận tín hiệu tăng vọt → `VNPT LLM` đối chiếu khuyến cáo Bộ Y tế, tạo thẻ cảnh báo ngắn → `SmartVoice` phát bản tin sáng nhắc trước cho phụ huynh. Nhờ nắm trước dấu hiệu, phụ huynh chủ động bỏ qua tin nhắn và quảng cáo sai sự thật.
 - **Ví dụ 2 — Ứng cứu khẩn cấp SOS (14:30 Chiều):** Phụ huynh nhận cuộc gọi mạo danh cơ quan điều tra gây áp lực yêu cầu giữ bí mật và chuyển tiền xác minh. Thay vì làm theo, phụ huynh bấm **1 nút SOS** trên màn hình → Thiết bị phát lời nhắc ngắt cuộc gọi ngay tại chỗ và gửi cảnh báo thời gian thực tới điện thoại người con. Người con gọi lại xác minh trong vòng **60 giây**, ngăn chặn hoàn toàn giao dịch chuyển khoản trái phép.
 
 ---

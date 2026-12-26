@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Slide Trình Bày Ý Tưởng Vòng 1 — VNPT Lá Chắn Số | VNPT AI Hackathon 2026</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Be Vietnam Pro', sans-serif;
+      background-color: #E2E8F0;
+      color: #0F172A;
+      margin: 0;
+      padding: 24px 0 60px;
+    }
+    .slide {
+      width: 1120px;
+      height: 630px;
+      margin: 0 auto 28px;
+      background: #FFFFFF;
+      border: 2px solid #BFDBFE;
+      border-radius: 16px;
+      overflow: hidden;
+      position: relative;
+      box-shadow: 0 12px 32px -8px rgba(15, 23, 42, 0.12);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 48px 56px;
+    }
+    .card-soft {
+      background: #FFFFFF;
+      border: 1.5px solid #BFDBFE;
+      border-radius: 14px;
+    }
+    .card-tint {
+      background: #F8FBFF;
+      border: 1.5px solid #BFDBFE;
+      border-radius: 14px;
+    }
+    .vnpt-accent {
+      color: #0066B3;
+    }
+    .pill-outline {
+      background: #F0F7FF;
+      border: 1px solid #BFDBFE;
+      color: #0066B3;
+    }
+    @page {
+      size: 1120px 630px;
+      margin: 0;
+    }
+    @media print {
+      body { background: #FFFFFF; padding: 0; }
+      #printToolbar { display: none !important; }
+      .slide {
+        margin: 0;
+        border-radius: 0;
+        box-shadow: none;
+        page-break-after: always;
+        break-after: page;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Thanh công cụ xuất PDF (Tự động ẩn khi lưu PDF) -->
+  <div id="printToolbar" class="sticky top-4 z-50 mx-auto mb-6 flex max-w-[1120px] items-center justify-between rounded-xl border border-blue-200 bg-white px-5 py-3.5 shadow-md">
+    <div>
+      <span class="text-xs font-bold uppercase tracking-wider text-[#0066B3]">Bộ 7 Slide Nộp Vòng 1 · Giao Diện Trắng Tối Giản Chuẩn Doanh Nghiệp</span>
+      <p class="text-xs text-slate-600 mt-0.5">Bấm nút bên phải &rarr; Chọn <strong>Save as PDF</strong> (Lưu dưới dạng PDF) &rarr; Bật <strong>Background graphics</strong> để xuất file PDF sắc nét.</p>
+    </div>
+    <button onclick="window.print()" class="shrink-0 rounded-lg bg-[#0066B3] px-5 py-2.5 text-xs font-bold text-white transition hover:bg-[#005291]">
+      Xuất File PDF (1-Click)
+    </button>
+  </div>
+
+  <!-- ==================== SLIDE 1: TRANG BÌA ==================== -->
+  <section class="slide">
+    <div class="flex items-center justify-between border-b border-blue-100 pb-4">
+      <span class="text-xs font-bold uppercase tracking-widest vnpt-accent">VNPT AI Hackathon 2026 · Sovereign Intelligence, NOW!</span>
+      <span class="pill-outline rounded-full px-3.5 py-1 text-xs font-bold">Track 1: The Dreamer</span>
+    </div>
+
+    <div class="my-auto max-w-4xl space-y-5">
+      <div class="inline-flex items-center gap-2 pill-outline rounded-lg px-3 py-1.5 text-xs font-bold">
+        <span>Lĩnh vực: An toàn số cộng đồng &amp; Bảo vệ tài chính hộ gia đình</span>
+      </div>
+      <h1 class="text-5xl font-extrabold tracking-tight text-slate-900">
+        VNPT Lá Chắn Số
+      </h1>
+      <p class="text-xl font-medium text-slate-600 leading-relaxed">
+        Ứng dụng AI cảnh báo sớm thủ đoạn lừa đảo trực tuyến và kết nối vòng tròn hỗ trợ khẩn cấp cho gia đình Việt trên hạ tầng số chủ quyền VNPT.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-4 gap-4 border-t border-blue-100 pt-5 text-xs">
+      <div class="card-tint px-4 py-2.5">
+        <span class="font-bold vnpt-accent block">vnSocial</span>
+        <span class="text-slate-600">Phát hiện sớm xu hướng lừa đảo</span>
+      </div>
+      <div class="card-tint px-4 py-2.5">
+        <span class="font-bold vnpt-accent block">VNPT LLM</span>
+        <span class="text-slate-600">Tóm tắt &amp; phân tích kịch bản</span>
+      </div>
+      <div class="card-tint px-4 py-2.5">
+        <span class="font-bold vnpt-accent block">VNPT SmartVoice</span>
+        <span class="text-slate-600">Phát thanh giọng nói 3 miền</span>
+      </div>
+      <div class="card-tint px-4 py-2.5">
+        <span class="font-bold vnpt-accent block">VNPT eKYC &amp; Cloud</span>
+        <span class="text-slate-600">Định danh &amp; bảo mật nội địa</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 2: BÀI TOÁN THỰC TIỄN ==================== -->
+  <section class="slide">
+    <div class="border-b border-blue-100 pb-3">
+      <span class="text-xs font-bold uppercase tracking-widest vnpt-accent">01 · Bối cảnh &amp; Vấn đề cấp thiết</span>
+      <h2 class="mt-1 text-2xl font-extrabold text-slate-900">Ba điểm nghẽn khiến người dân vẫn sập bẫy lừa đảo công nghệ cao</h2>
+    </div>
+
+    <div class="grid grid-cols-3 gap-6 my-auto">
+      <div class="card-soft p-6 space-y-3">
+        <span class="pill-outline inline-block rounded-md px-2.5 py-1 font-mono text-xs font-bold">Vấn đề 01</span>
+        <h3 class="text-lg font-bold text-slate-900">Kịch bản biến đổi liên tục</h3>
+        <p class="text-sm text-slate-600 leading-relaxed">
+          Tội phạm mạng liên tục thay đổi hình thức (mạo danh cổng dịch vụ công, ngân hàng, đơn vị giao vận, giả giọng nói AI) khiến các danh sách chặn số tĩnh nhanh chóng lỗi thời.
+        </p>
+      </div>
+
+      <div class="card-soft p-6 space-y-3">
+        <span class="pill-outline inline-block rounded-md px-2.5 py-1 font-mono text-xs font-bold">Vấn đề 02</span>
+        <h3 class="text-lg font-bold text-slate-900">Rào cản tiếp nhận thông tin</h3>
+        <p class="text-sm text-slate-600 leading-relaxed">
+          Các bài viết cảnh báo trên báo chí thường dài và nhiều thuật ngữ kỹ thuật; nhóm người cao tuổi ngại đọc chữ nhỏ nên không nắm được dấu hiệu nhận diện cốt lõi.
+        </p>
+      </div>
+
+      <div class="card-soft p-6 space-y-3">
+        <span class="pill-outline inline-block rounded-md px-2.5 py-1 font-mono text-xs font-bold">Vấn đề 03</span>
+        <h3 class="text-lg font-bold text-slate-900">Thiếu kênh cầu cứu tức thì</h3>
+        <p class="text-sm text-slate-600 leading-relaxed">
+          Khi gặp cuộc gọi thao túng tâm lý, nạn nhân thường bị thúc ép giữ bí mật và chuyển tiền ngay, trong khi người thân đi làm xa không có công cụ nhận biết để can thiệp kịp thời.
+        </p>
+      </div>
+    </div>
+
+    <div class="card-tint px-6 py-3.5 flex items-center justify-between text-sm">
+      <span class="font-bold vnpt-accent">Mục tiêu giải pháp:</span>
+      <span class="text-slate-700">Kết hợp <strong>Cảnh báo sớm tự động bằng giọng nói</strong> và <strong>Kênh hỗ trợ khẩn cấp giữa các thành viên gia đình</strong> trên cùng một ứng dụng tối giản.</span>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 3: GIẢI PHÁP 2 TRỤ CỘT ==================== -->
+  <section class="slide">
+    <div class="border-b border-blue-100 pb-3">
+      <span class="text-xs font-bold uppercase tracking-widest vnpt-accent">02 · Giải pháp cốt lõi</span>
+      <h2 class="mt-1 text-2xl font-extrabold text-slate-900">Kiến trúc bảo vệ khép kín tập trung vào 2 trụ cột chính</h2>
+    </div>
+
+    <div class="grid grid-cols-2 gap-8 my-auto">
+      <div class="card-tint p-7 space-y-4">
+        <div class="flex items-center justify-between">
+          <span class="pill-outline rounded-md px-3 py-1 text-xs font-bold">Trụ cột 01 · Phòng ngừa trước rủi ro</span>
+          <span class="font-mono text-xs text-slate-500">AI Scam Radar</span>
+        </div>
+        <h3 class="text-xl font-extrabold text-slate-900">Bản tin &amp; Phát thanh Cảnh báo Thủ đoạn mới</h3>
+        <ul class="space-y-2.5 text-sm text-slate-700 leading-relaxed">
+          <li><strong>1. Phát hiện xu hướng sớm:</strong> Kết nối <code>vnSocial</code> ghi nhận các phương thức lừa đảo vừa xuất hiện trên mạng xã hội và báo chí trong 24 giờ qua.</li>
+          <li><strong>2. Chuẩn hóa ngắn gọn:</strong> <code>VNPT LLM</code> tóm tắt mỗi thủ đoạn thành 3 ý rõ ràng: <em>Phương thức tiếp cận &rarr; Dấu hiệu giả mạo &rarr; Nguyên tắc xử lý</em>.</li>
+          <li><strong>3. Phát thanh 3 miền:</strong> <code>VNPT SmartVoice</code> chuyển bản tin thành âm thanh 25 giây giúp người lớn tuổi dễ dàng nghe mỗi sáng.</li>
+        </ul>
+      </div>
+
+      <div class="card-tint p-7 space-y-4">
+        <div class="flex items-center justify-between">
+          <span class="pill-outline rounded-md px-3 py-1 text-xs font-bold">Trụ cột 02 · Ứng cứu khi gặp sự cố</span>
+          <span class="font-mono text-xs text-slate-500">Family SOS Circle</span>
+        </div>
+        <h3 class="text-xl font-extrabold text-slate-900">Vòng tròn Liên kết &amp; Hỗ trợ Gia đình tức thì</h3>
+        <ul class="space-y-2.5 text-sm text-slate-700 leading-relaxed">
+          <li><strong>1. Hai chế độ hiển thị:</strong> Giao diện chữ lớn tối giản dành cho cha mẹ lớn tuổi và giao diện quản lý an toàn dành cho con cái.</li>
+          <li><strong>2. Hướng dẫn tại chỗ 1 chạm:</strong> Khi gặp cuộc gọi/tin nhắn khả nghi, cha mẹ chạm nút SOS để nghe hướng dẫn bình tĩnh ngắt kết nối, không cung cấp mã OTP.</li>
+          <li><strong>3. Đồng bộ cảnh báo thời gian thực:</strong> Gửi ngay thông báo kèm phân tích rủi ro của AI tới điện thoại người thân để gọi lại xác minh kịp thời.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="border-t border-blue-100 pt-3 text-xs text-slate-500 flex justify-between">
+      <span>Thiết kế tập trung đúng trọng tâm: Dễ dùng cho người cao tuổi — Minh bạch thông tin cho người bảo hộ.</span>
+      <span class="font-semibold vnpt-accent">VNPT Lá Chắn Số</span>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 4: HỆ SINH THÁI VNPT SOVEREIGN AI ==================== -->
+  <section class="slide">
+    <div class="border-b border-blue-100 pb-3">
+      <span class="text-xs font-bold uppercase tracking-widest vnpt-accent">03 · Phương pháp &amp; Công nghệ</span>
+      <h2 class="mt-1 text-2xl font-extrabold text-slate-900">Ứng dụng đồng bộ Hệ sinh thái VNPT Sovereign AI</h2>
+    </div>
+
+    <div class="my-auto space-y-6">
+      <div class="grid grid-cols-4 gap-5">
+        <div class="card-soft p-5 space-y-2">
+          <span class="font-mono text-xs font-bold vnpt-accent">BƯỚC 01</span>
+          <h4 class="text-base font-bold text-slate-900">vnSocial</h4>
+          <p class="text-xs text-slate-600 leading-relaxed">
+            Thu thập và thống kê tần suất xuất hiện của các từ khóa, tên miền và kịch bản lừa đảo mới trên không gian mạng Việt Nam.
+          </p>
+        </div>
+
+        <div class="card-soft p-5 space-y-2">
+          <span class="font-mono text-xs font-bold vnpt-accent">BƯỚC 02</span>
+          <h4 class="text-base font-bold text-slate-900">VNPT LLM</h4>
+          <p class="text-xs text-slate-600 leading-relaxed">
+            Chưng cất nội dung cảnh báo súc tích, phân loại nhóm rủi ro theo đối tượng và đánh giá mức độ khẩn cấp của tín hiệu SOS.
+          </p>
+        </div>
+
+        <div class="card-soft p-5 space-y-2">
+          <span class="font-mono text-xs font-bold vnpt-accent">BƯỚC 03</span>
+          <h4 class="text-base font-bold text-slate-900">VNPT SmartVoice</h4>
+          <p class="text-xs text-slate-600 leading-relaxed">
+            Tổng hợp giọng đọc bản tin Bắc - Trung - Nam tự nhiên (TTS) và hỗ trợ nhập liệu tình huống nghi ngờ bằng giọng nói (STT).
+          </p>
+        </div>
+
+        <div class="card-soft p-5 space-y-2">
+          <span class="font-mono text-xs font-bold vnpt-accent">BƯỚC 04</span>
+          <h4 class="text-base font-bold text-slate-900">VNPT eKYC &amp; Cloud</h4>
+          <p class="text-xs text-slate-600 leading-relaxed">
+            Xác thực danh tính chính chủ khi liên kết vòng tròn gia đình; lưu trữ dữ liệu trong nước tuân thủ Nghị định 13/2023/NĐ-CP.
+          </p>
+        </div>
+      </div>
+
+      <div class="card-tint p-5 flex items-center justify-between text-xs">
+        <div class="space-y-1">
+          <span class="font-bold text-slate-900 block">Hiệu quả tối ưu tài nguyên hệ thống (Resource Efficiency):</span>
+          <span class="text-slate-600">Bản tin Radar được xử lý định kỳ và lưu bộ nhớ đệm (Cache) phục vụ chung cho hàng triệu người dùng, giúp tiết kiệm trên 90% chi phí gọi Token LLM.</span>
+        </div>
+        <span class="pill-outline shrink-0 rounded-lg px-3.5 py-2 font-mono font-bold">Độ trễ SOS &lt; 1.5 giây</span>
+      </div>
+    </div>
+
+    <div class="border-t border-blue-100 pt-3 text-xs text-slate-500">
+      Kiến trúc: Mobile App PWA &rarr; Serverless API Gateway &rarr; Cụm API VNPT AI &rarr; Hạ tầng thông báo thuê bao VinaPhone.
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 5: VÍ DỤ TÌNH HUỐNG THỰC TẾ ==================== -->
+  <section class="slide">
+    <div class="border-b border-blue-100 pb-3">
+      <span class="text-xs font-bold uppercase tracking-widest vnpt-accent">04 · Minh họa vận hành thực tế</span>
+      <h2 class="mt-1 text-2xl font-extrabold text-slate-900">Hai kịch bản điển hình bảo vệ người dùng trong thực tế</h2>
+    </div>
+
+    <div class="grid grid-cols-2 gap-7 my-auto">
+      <!-- Case Study A -->
+      <div class="card-soft p-6 space-y-3.5">
+        <div class="border-b border-blue-100 pb-2.5 flex items-center justify-between">
+          <span class="text-sm font-extrabold vnpt-accent">Tình huống A · Phòng ngừa chủ động</span>
+          <span class="text-xs text-slate-500">07:00 Sáng</span>
+        </div>
+        <div class="space-y-2.5 text-xs text-slate-700 leading-relaxed">
+          <p><strong class="text-slate-900">Sự việc:</strong> Xuất hiện đợt phát tán tin nhắn SMS/Zalo giả mạo ngân hàng và cổng dịch vụ công yêu cầu bấm link cập nhật sinh trắc học.</p>
+          <p><strong class="text-slate-900">Xử lý của AI:</strong> <code>vnSocial</code> phát hiện lượng thảo luận cảnh báo tăng vọt &rarr; <code>VNPT LLM</code> tạo thẻ tóm tắt 3 dòng &rarr; <code>SmartVoice</code> phát bản tin âm thanh 25 giây trên máy phụ huynh.</p>
+          <p class="card-tint p-3 text-slate-800"><strong>Kết quả:</strong> Phụ huynh nắm trước dấu hiệu nhận biết (không bấm link ngoài ứng dụng chính thức), chủ động bỏ qua tin nhắn giả mạo nhận được vào buổi trưa.</p>
+        </div>
+      </div>
+
+      <!-- Case Study B -->
+      <div class="card-soft p-6 space-y-3.5">
+        <div class="border-b border-blue-100 pb-2.5 flex items-center justify-between">
+          <span class="text-sm font-extrabold vnpt-accent">Tình huống B · Ứng cứu khẩn cấp SOS</span>
+          <span class="text-xs text-slate-500">14:30 Chiều</span>
+        </div>
+        <div class="space-y-2.5 text-xs text-slate-700 leading-relaxed">
+          <p><strong class="text-slate-900">Sự việc:</strong> Kẻ gian gọi điện mạo danh cơ quan điều tra (hoặc dùng Deepfake giả giọng người thân) gây sức ép yêu cầu giữ bí mật và chuyển khoản ngay.</p>
+          <p><strong class="text-slate-900">Xử lý của AI:</strong> Phụ huynh chạm <strong>1 nút SOS</strong> trên màn hình &rarr; App phát giọng nhắc nhở ngắt cuộc gọi, đồng thời đẩy cảnh báo kèm phân tích kịch bản của <code>VNPT LLM</code> sang máy người con.</p>
+          <p class="card-tint p-3 text-slate-800"><strong>Kết quả:</strong> Người con nhận tín hiệu tức thì và gọi lại xác minh trong vòng 60 giây, ngăn chặn thành công giao dịch chuyển tiền bất thường.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="border-t border-blue-100 pt-3 text-xs text-slate-500">
+      Bản mẫu giao diện (Prototype PWA) đã hỗ trợ mô phỏng trực quan cả hai luồng tương tác trên máy tính và điện thoại di động.
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 6: MÔ HÌNH TRIỂN KHAI & THƯƠNG MẠI HÓA ==================== -->
+  <section class="slide">
+    <div class="border-b border-blue-100 pb-3">
+      <span class="text-xs font-bold uppercase tracking-widest vnpt-accent">05 · Tính khả thi &amp; Giá trị thương mại</span>
+      <h2 class="mt-1 text-2xl font-extrabold text-slate-900">Cộng hưởng trực tiếp cùng hệ sinh thái VinaPhone &amp; My VNPT</h2>
+    </div>
+
+    <div class="grid grid-cols-3 gap-6 my-auto">
+      <div class="card-soft p-6 space-y-2.5">
+        <span class="pill-outline inline-block rounded-md px-2.5 py-1 text-xs font-bold">Tầng 01 · Phổ cập cộng đồng</span>
+        <h3 class="text-base font-extrabold text-slate-900">Miễn phí Bản tin Radar (0đ)</h3>
+        <p class="text-xs text-slate-600 leading-relaxed">
+          Cung cấp miễn phí tính năng đọc và nghe bản tin cảnh báo hàng ngày cho mọi người dân, gia tăng uy tín bảo vệ khách hàng của Tập đoàn VNPT.
+        </p>
+      </div>
+
+      <div class="card-tint p-6 space-y-2.5">
+        <span class="pill-outline inline-block rounded-md px-2.5 py-1 text-xs font-bold">Tầng 02 · Gói cước Gia đình</span>
+        <h3 class="text-base font-extrabold text-slate-900">Dịch vụ VAS (15.000 – 25.000đ/tháng)</h3>
+        <p class="text-xs text-slate-600 leading-relaxed">
+          Bảo vệ nhóm 4–5 thành viên gia đình. Bổ sung kênh gửi SMS cảnh báo ưu tiên nội mạng VinaPhone ngay cả khi thiết bị người thân mất kết nối Internet.
+        </p>
+      </div>
+
+      <div class="card-soft p-6 space-y-2.5">
+        <span class="pill-outline inline-block rounded-md px-2.5 py-1 text-xs font-bold">Tầng 03 · Tích hợp nền tảng</span>
+        <h3 class="text-base font-extrabold text-slate-900">Mini-App trên My VNPT</h3>
+        <p class="text-xs text-slate-600 leading-relaxed">
+          Đóng gói dưới dạng tiện ích tích hợp sẵn trên ứng dụng <strong>My VNPT</strong>, tiếp cận trực tiếp tệp hàng chục triệu thuê bao di động và hộ gia đình hiện hữu.
+        </p>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-3 gap-4 card-tint p-4 text-center text-xs">
+      <div>
+        <span class="font-mono text-lg font-extrabold vnpt-accent block">30+ Triệu</span>
+        <span class="text-slate-600">Thuê bao VinaPhone tiềm năng</span>
+      </div>
+      <div class="border-x border-blue-200">
+        <span class="font-mono text-lg font-extrabold vnpt-accent block">&lt; 2.500 VNĐ/hộ</span>
+        <span class="text-slate-600">Chi phí vận hành API &amp; Cloud hàng tháng</span>
+      </div>
+      <div>
+        <span class="font-mono text-lg font-extrabold vnpt-accent block">Nghị định 13/2023</span>
+        <span class="text-slate-600">Tuân thủ bảo vệ dữ liệu cá nhân tại Việt Nam</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 7: LỘ TRÌNH PHÁT TRIỂN ==================== -->
+  <section class="slide">
+    <div class="border-b border-blue-100 pb-3">
+      <span class="text-xs font-bold uppercase tracking-widest vnpt-accent">06 · Lộ trình thực thi</span>
+      <h2 class="mt-1 text-2xl font-extrabold text-slate-900">Kế hoạch hoàn thiện sản phẩm từ Prototype đến thực tế</h2>
+    </div>
+
+    <div class="grid grid-cols-3 gap-6 my-auto">
+      <div class="card-soft p-6 space-y-2.5">
+        <span class="font-mono text-xs font-bold vnpt-accent">GIAI ĐOẠN 01 · HIỆN TẠI</span>
+        <h3 class="text-base font-extrabold text-slate-900">Hoàn thiện Prototype Vòng 1</h3>
+        <p class="text-xs text-slate-600 leading-relaxed">
+          Xây dựng hoàn chỉnh ứng dụng mẫu (Mobile App PWA) minh họa hai giao diện Cha Mẹ &harr; Con Cái, bản tin phát thanh 3 miền và luồng báo động SOS.
+        </p>
+      </div>
+
+      <div class="card-soft p-6 space-y-2.5">
+        <span class="font-mono text-xs font-bold vnpt-accent">GIAI ĐOẠN 02 · VÒNG 2 (TOP 20)</span>
+        <h3 class="text-base font-extrabold text-slate-900">Tích hợp Live API VNPT AI</h3>
+        <p class="text-xs text-slate-600 leading-relaxed">
+          Đấu nối trực tiếp hệ thống với cổng API thực tế của <code>vnSocial</code>, <code>VNPT LLM</code>, <code>SmartVoice</code> và <code>eKYC</code>; kiểm thử hiệu năng và độ chính xác.
+        </p>
+      </div>
+
+      <div class="card-soft p-6 space-y-2.5">
+        <span class="font-mono text-xs font-bold vnpt-accent">GIAI ĐOẠN 03 · TRIỂN KHAI MỞ RỘNG</span>
+        <h3 class="text-base font-extrabold text-slate-900">Đưa lên My VNPT &amp; SMS VAS</h3>
+        <p class="text-xs text-slate-600 leading-relaxed">
+          Hoàn thiện bảo mật, kết nối luồng tin nhắn cảnh báo nội mạng VinaPhone và thử nghiệm thực tế cho nhóm khách hàng hộ gia đình.
+        </p>
+      </div>
+    </div>
+
+    <div class="card-tint px-6 py-4 flex items-center justify-between">
+      <div>
+        <div class="text-base font-extrabold text-slate-900">VNPT Lá Chắn Số — Ứng dụng AI chủ quyền bảo vệ sự an toàn số cho mọi gia đình Việt</div>
+        <div class="text-xs text-slate-500 mt-0.5">VNPT AI Hackathon 2026 · Track 1: The Dreamer</div>
+      </div>
+      <span class="font-mono text-xs font-bold vnpt-accent">vnptai.io</span>
+    </div>
+  </section>
+
+</body>
+</html>
